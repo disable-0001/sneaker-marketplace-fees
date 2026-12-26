@@ -80,13 +80,15 @@ npx skills add disable-0001/sneaker-marketplace-fees
 ## Limits
 
 - Fees change. Read `fees_checked` before you use a figure, and check the marketplace before you list.
-- The index does not include income tax, VAT returns or the cost of the pair.
+- The index does not include income tax, VAT returns or the cost of the pair. For the VAT under the EU margin scheme, use [vat-margin-scheme-calculator](https://github.com/disable-0001/vat-margin-scheme-calculator).
 - KLEKT is not in this copy. Its operator has been in administration since 27 October 2026 ([The Gazette, notice 5242152](https://www.thegazette.co.uk/notice/5242152)).
 - The method is on the [methodology page](https://restock.gg/tools/marketplace-fee-index/methodology).
 
 ## Record your own sales
 
 The free spreadsheet [reseller-inventory-tracker](https://github.com/disable-0001/reseller-inventory-tracker) (Google Sheets, Excel) calculates payout, profit and ROI for each pair from the fees of the order.
+
+To see the current StockX and GOAT asks for each size, use the script [stockx-goat-price-compare](https://github.com/disable-0001/stockx-goat-price-compare) (it needs a Barcodes.gg API token).
 
 ## Use and citation
 
