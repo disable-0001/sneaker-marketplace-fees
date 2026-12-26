@@ -20,14 +20,50 @@ The WeTheNew row starts from an offer that WeTheNew accepts, not from a price th
 
 The file [data.csv](data.csv) also holds the payouts for sales of 150 EUR and 500 EUR.
 
-## How to compare StockX and GOAT payouts
+## StockX or GOAT: which one pays more?
 
-1. Take the same sale price on both sites.
-2. Subtract the transaction fee of your seller level, the payment fee and the shipping fee for your country.
-3. Compare the amount that you receive, not the fee percentage. A fixed shipping fee weighs more on a cheap pair.
+For the same sale price, the answer depends on the country of the seller, the seller level and the price of the pair.
+StockX Level 1 takes 9% plus 3% for the payment. Alias (the seller app of GOAT) takes 9.5% plus 2.9% for the cash-out, for a seller with a rating of 90 or more. Both add a fixed amount that depends on the country.
 
-At 250 EUR, a StockX Level 1 seller in Spain keeps 212.00 EUR, and an Alias seller with a rating of 90 or more keeps 211.85 EUR.
-Calculators for other prices: [GOAT and Alias](https://restock.gg/tools/goat-fee-calculator) and [all marketplaces](https://restock.gg/tools/marketplace-fee-index).
+| Seller in | StockX Level 1 takes | GOAT / Alias takes | Which one pays more (sales of 150 to 500 EUR) |
+|---|---|---|---|
+| Spain | 12% + 8.00 EUR | 12.4% + 7.15 EUR | GOAT below 212.50 EUR, StockX above |
+| Germany | 12% + 5.00 EUR | 12.4% + 4.47 EUR | StockX |
+| France | 12% + 7.00 EUR | 12.4% + 5.36 EUR | GOAT below 410 EUR, StockX above |
+| Italy | 12% + 7.00 EUR | 12.4% + 7.15 EUR | StockX |
+| Netherlands | 12% + 5.00 EUR | 12.4% + 5.36 EUR | StockX |
+| United Kingdom | 12% + 4.77 EUR | 12.4% + 4.47 EUR | StockX |
+| United States | 12% + 4.47 EUR | 12.4% + 4.47 EUR | StockX |
+
+We calculated the fixed amounts and the turning points from [data.csv](data.csv). Amounts in pounds and dollars are converted to EUR at the ECB rate of 26 October 2026.
+The difference is small: at most 1.04 EUR on a pair of 150 EUR and 2.36 EUR on a pair of 500 EUR. The price that a buyer pays on each site usually matters more than the fee, so compare the highest offers too.
+
+StockX Level 3 takes one point less (11%). With Level 3, StockX pays more than GOAT in all seven countries for sales of 150 to 500 EUR.
+
+## Compare the payouts of your own sale
+
+[payout.py](payout.py) needs Python 3.8 or later and no packages:
+
+```sh
+python payout.py 220 --country ES --cost 160
+```
+
+```
+WeTheNew (Bank transfer)            217.50 EUR  profit    57.50  fees checked 2026-09-28
+eBay (Business seller)              198.99 EUR  profit    38.99  fees checked 2026-10-09
+StockX (Level 3)                    187.80 EUR  profit    27.80  fees checked 2026-11-18
+StockX (Level 1)                    185.60 EUR  profit    25.60  fees checked 2026-11-18
+Alias / GOAT (Rating 90+)           185.57 EUR  profit    25.57  fees checked 2026-09-28
+eBay: you pay the postage on top. WeTheNew: the price is an offer that WeTheNew accepts, not a buyer price.
+```
+
+It covers sales of 150 to 500 EUR. Below that, minimum fees change the result: use the calculators for [GOAT and Alias](https://restock.gg/tools/goat-fee-calculator) and [all marketplaces](https://restock.gg/tools/marketplace-fee-index).
+
+The same comparison as a skill for Claude Code, Cursor and other AI assistants:
+
+```sh
+npx skills add disable-0001/sneaker-marketplace-fees
+```
 
 ## Columns
 

@@ -1,0 +1,8 @@
+{
+  "name": "restocksaio",
+  "owner": { "name": "RestocksAIO", "email": "hello@restock.gg" },
+  "metadata": { "description": "Tools for sneaker resellers." },
+  "plugins": [
+    { "name": "compare-sneaker-payouts", "source": "./", "description": "Compare seller payouts on StockX, GOAT (Alias), eBay, POIZON and WeTheNew.", "category": "productivity" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "compare-sneaker-payouts",
+  "version": "1.0.0",
+  "description": "Compare what a sneaker seller keeps after fees on StockX, GOAT (Alias), eBay, POIZON and WeTheNew in seven countries.",
+  "author": { "name": "RestocksAIO", "email": "hello@restock.gg", "url": "https://restock.gg" },
+  "homepage": "https://restock.gg/tools/marketplace-fee-index",
+  "repository": "https://github.com/disable-0001/sneaker-marketplace-fees",
+  "keywords": ["stockx", "goat", "ebay", "seller fees", "payout", "resale", "sneakers"]
+}
