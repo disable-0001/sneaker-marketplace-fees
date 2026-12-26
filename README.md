@@ -84,6 +84,10 @@ npx skills add disable-0001/sneaker-marketplace-fees
 - KLEKT is not in this copy. Its operator has been in administration since 27 October 2026 ([The Gazette, notice 5242152](https://www.thegazette.co.uk/notice/5242152)).
 - The method is on the [methodology page](https://restock.gg/tools/marketplace-fee-index/methodology).
 
+## Record your own sales
+
+The free spreadsheet [reseller-inventory-tracker](https://github.com/disable-0001/reseller-inventory-tracker) (Google Sheets, Excel) calculates payout, profit and ROI for each pair from the fees of the order.
+
 ## Use and citation
 
 You can use the figures for free in articles and other editorial work, with a link to RestocksAIO.
