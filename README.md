@@ -4,6 +4,12 @@ What a sneaker seller keeps after a sale on StockX, Alias / GOAT, eBay, POIZON a
 The figures come from the official fee pages of each marketplace.
 [RestocksAIO](https://restock.gg/tools/marketplace-fee-index), software for resellers, makes the index and maintains this repository.
 
+**[Compare your own prices in the browser](https://disable-0001.github.io/sneaker-marketplace-fees/)**: type the price that each site offers and see where you keep the most.
+
+[Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md)
+
+![Calculator: StockX or GOAT, which one pays the seller more](docs/img/en.png)
+
 ## Payout of a 250 EUR sale, in EUR
 
 | Marketplace | ES | DE | FR | IT | NL | GB | US |

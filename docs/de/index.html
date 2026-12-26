@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockX oder GOAT: Wo bekommen Verkäufer mehr? Rechner</title>
+<meta name="description" content="Preis pro Plattform eingeben und sehen, was nach den Gebühren von StockX, GOAT / Alias, eBay und WeTheNew übrig bleibt. Für Verkäufer in sieben Ländern.">
+<link rel="canonical" href="https://disable-0001.github.io/sneaker-marketplace-fees/de/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/sneaker-marketplace-fees/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/sneaker-marketplace-fees/de/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/sneaker-marketplace-fees/fr/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/sneaker-marketplace-fees/es/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/sneaker-marketplace-fees/it/">
+<link rel="alternate" hreflang="nl" href="https://disable-0001.github.io/sneaker-marketplace-fees/nl/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/sneaker-marketplace-fees/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"StockX oder GOAT: Wo bekommen Verkäufer mehr? Rechner","url":"https://disable-0001.github.io/sneaker-marketplace-fees/de/","description":"Preis pro Plattform eingeben und sehen, was nach den Gebühren von StockX, GOAT / Alias, eBay und WeTheNew übrig bleibt. Für Verkäufer in sieben Ländern.","inLanguage":"de","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"RestocksAIO","url":"https://restock.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"StockX oder GOAT: Wo bekommen Verkäufer mehr?","acceptedAnswer":{"@type":"Answer","text":"Beim gleichen Verkaufspreis zahlen StockX und GOAT fast gleich viel aus. StockX nimmt mit Level 1 12 % plus einen festen Betrag, GOAT (Verkäufer-App Alias) 12,4 % plus einen festen Betrag. In Deutschland zahlt StockX etwas mehr aus: 215,00 Euro statt 214,53 Euro bei einem Paar für 250 Euro. Meist zählt der Preis auf der jeweiligen Plattform mehr als die Gebühr. Vergleiche hier deine echten Preise."}},{"@type":"Question","name":"Warum hängt der feste Betrag vom Land ab?","acceptedAnswer":{"@type":"Answer","text":"StockX zieht je nach Land einen anderen Betrag für den Versand ab: 5 Euro in Deutschland, 8 Euro in Spanien. Bei GOAT gibt es eine Verkäufergebühr in US-Dollar, die auch vom Land abhängt."}},{"@type":"Question","name":"Lohnt sich ein höheres StockX-Level?","acceptedAnswer":{"@type":"Answer","text":"Etwas. Level 3 kostet einen Prozentpunkt weniger als Level 1, also 2,50 Euro bei einem Verkauf für 250 Euro. Mit Level 3 zahlt StockX in allen sieben Ländern mehr aus als GOAT, bei Verkäufen von 150 bis 500 Euro."}},{"@type":"Question","name":"Warum beginnt der Rechner erst bei 150 Euro?","acceptedAnswer":{"@type":"Answer","text":"Darunter ändern Mindestgebühren das Ergebnis. Die Rechner auf restock.gg berücksichtigen diese Mindestgebühren."}},{"@type":"Question","name":"Sind Einkommensteuer oder Umsatzsteuer enthalten?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Werte zeigen die Auszahlung nach den Gebühren der Plattform."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <b>Deutsch</b> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <a href="../es/" lang="es" hreflang="es">Español</a> <a href="../it/" lang="it" hreflang="it">Italiano</a> <a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></nav>
+<main>
+<h1>StockX oder GOAT: Wo bekommen Verkäufer mehr?</h1>
+<p>Beim gleichen Verkaufspreis zahlen StockX und GOAT fast gleich viel aus. StockX nimmt mit Level 1 12 % plus einen festen Betrag, GOAT (Verkäufer-App Alias) 12,4 % plus einen festen Betrag. In Deutschland zahlt StockX etwas mehr aus: 215,00 Euro statt 214,53 Euro bei einem Paar für 250 Euro. Meist zählt der Preis auf der jeweiligen Plattform mehr als die Gebühr. Vergleiche hier deine echten Preise.</p>
+<form id="f" onsubmit="return false">
+<label>Dein Land<select name="country"><option value="ES">Spanien</option><option value="DE" selected>Deutschland</option><option value="FR">Frankreich</option><option value="IT">Italien</option><option value="NL">Niederlande</option><option value="GB">Vereinigtes Königreich</option><option value="US">USA</option></select></label>
+<label>StockX Seller Level<select name="level"><option>Level 1</option><option>Level 3</option></select></label>
+<label>Preis auf StockX (EUR)<input name="stockx" inputmode="decimal" placeholder="250"></label>
+<label>Preis auf GOAT (EUR)<input name="goat" inputmode="decimal" placeholder="255"></label>
+<label>Preis auf eBay (EUR)<input name="ebay" inputmode="decimal" placeholder="240"></label>
+<label>Dein Versand bei eBay (EUR)<input name="post" inputmode="decimal" placeholder="7"></label>
+<label>Angebot von WeTheNew (EUR)<input name="wtn" inputmode="decimal" placeholder="210"></label>
+<label>Dein Einkaufspreis (optional, EUR)<input name="cost" inputmode="decimal"></label>
+<button>Auszahlungen vergleichen</button>
+</form>
+<div id="out" role="status"></div>
+<p class="note">eBay: Den Versand zahlst du selbst, trage ihn deshalb ein. WeTheNew: Der Preis ist ein Angebot, das WeTheNew annimmt, kein Käuferpreis. GOAT: mit einer Verkäuferbewertung ab 90 und mit Auszahlung. Die Seite rechnet in deinem Browser und sendet keine Daten.</p>
+<h2>StockX und GOAT nach Land</h2>
+<div class="scroll"><table><tr><th>Verkäufer in</th><th>StockX Level 1 nimmt</th><th>GOAT / Alias nimmt</th><th>Wer zahlt mehr aus (150 bis 500 EUR)</th></tr><tr><td>Spanien</td><td>12 % + 8,00 EUR</td><td>12,4 % + 7,15 EUR</td><td>GOAT unter 212,50 EUR, darüber StockX</td></tr><tr><td>Deutschland</td><td>12 % + 5,00 EUR</td><td>12,4 % + 4,47 EUR</td><td>StockX</td></tr><tr><td>Frankreich</td><td>12 % + 7,00 EUR</td><td>12,4 % + 5,36 EUR</td><td>GOAT unter 410,00 EUR, darüber StockX</td></tr><tr><td>Italien</td><td>12 % + 7,00 EUR</td><td>12,4 % + 7,15 EUR</td><td>StockX</td></tr><tr><td>Niederlande</td><td>12 % + 5,00 EUR</td><td>12,4 % + 5,36 EUR</td><td>StockX</td></tr><tr><td>Vereinigtes Königreich</td><td>12 % + 4,77 EUR</td><td>12,4 % + 4,47 EUR</td><td>StockX</td></tr><tr><td>USA</td><td>12 % + 4,47 EUR</td><td>12,4 % + 4,47 EUR</td><td>StockX</td></tr></table></div>
+<h2>Was von einem Verkauf für 250 EUR bleibt</h2>
+<div class="scroll"><table><tr><th>Plattform</th><th class="n">ES</th><th class="n">DE</th><th class="n">FR</th><th class="n">IT</th><th class="n">NL</th><th class="n">GB</th><th class="n">US</th></tr><tr><td>StockX (Level 1)</td><td class="n">212,00</td><td class="n">215,00</td><td class="n">213,00</td><td class="n">213,00</td><td class="n">215,00</td><td class="n">215,23</td><td class="n">215,53</td></tr><tr><td>StockX (Level 3)</td><td class="n">214,50</td><td class="n">217,50</td><td class="n">215,50</td><td class="n">215,50</td><td class="n">217,50</td><td class="n">217,73</td><td class="n">218,03</td></tr><tr><td>Alias / GOAT (Bewertung 90+)</td><td class="n">211,85</td><td class="n">214,53</td><td class="n">213,64</td><td class="n">211,85</td><td class="n">213,64</td><td class="n">214,53</td><td class="n">214,53</td></tr><tr><td>eBay (gewerblich)</td><td class="n">226,18</td><td class="n">232,05</td><td class="n">218,78</td><td class="n">230,28</td><td class="n">–</td><td class="n">231,15</td><td class="n">230,00</td></tr><tr><td>POIZON (nur US-Firmen)</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">229,91</td></tr><tr><td>WeTheNew (Überweisung)</td><td class="n">247,50</td><td class="n">247,50</td><td class="n">247,50</td><td class="n">247,50</td><td class="n">247,50</td><td class="n">–</td><td class="n">–</td></tr></table></div>
+<p class="note">Ein Strich heißt: Der Index hat für dieses Land keinen Wert. Beim Wert für eBay ist der Versand, den du zahlst, nicht abgezogen. Der Wert für WeTheNew geht von einem Angebot aus, das WeTheNew annimmt, nicht von einem Käuferpreis. Gebührenseiten zuletzt geprüft: StockX 18. November 2026, GOAT / Alias und WeTheNew 28. September 2026, eBay 9. Oktober 2026. Wechselkurse der EZB, 26. Oktober 2026. Gebühren ändern sich: Prüfe die Plattform, bevor du einstellst.</p>
+<h2>Fragen</h2>
+<h3>Warum hängt der feste Betrag vom Land ab?</h3>
+<p>StockX zieht je nach Land einen anderen Betrag für den Versand ab: 5 Euro in Deutschland, 8 Euro in Spanien. Bei GOAT gibt es eine Verkäufergebühr in US-Dollar, die auch vom Land abhängt.</p>
+<h3>Lohnt sich ein höheres StockX-Level?</h3>
+<p>Etwas. Level 3 kostet einen Prozentpunkt weniger als Level 1, also 2,50 Euro bei einem Verkauf für 250 Euro. Mit Level 3 zahlt StockX in allen sieben Ländern mehr aus als GOAT, bei Verkäufen von 150 bis 500 Euro.</p>
+<h3>Warum beginnt der Rechner erst bei 150 Euro?</h3>
+<p>Darunter ändern Mindestgebühren das Ergebnis. Die Rechner auf restock.gg berücksichtigen diese Mindestgebühren.</p>
+<h3>Sind Einkommensteuer oder Umsatzsteuer enthalten?</h3>
+<p>Nein. Die Werte zeigen die Auszahlung nach den Gebühren der Plattform.</p>
+<ul><li><a href="https://restock.gg/de/tools/stockx-fee-calculator">StockX-Gebührenrechner</a></li><li><a href="https://restock.gg/de/tools/goat-fee-calculator">GOAT- und Alias-Gebührenrechner</a></li><li><a href="https://restock.gg/de/tools/marketplace-fee-index">Gebührenindex für alle Plattformen</a></li></ul>
+</main>
+<footer><p>Von <a href="https://restock.gg/de">RestocksAIO</a>, Software für Sneaker-Reseller. Die Zahlen stammen aus dem <a href="https://restock.gg/de/tools/marketplace-fee-index">Gebührenindex</a>. <a href="https://github.com/disable-0001/sneaker-marketplace-fees/blob/main/README.de.md">GitHub</a></p></footer>
+<script type="module">
+import DATA from "../data.js";
+import { compare, number } from "../payout.js";
+const M = {"best":"{site} zahlt am meisten aus: {x} EUR.","profit":"Gewinn","range":"{site}: Diese Seite rechnet mit Preisen von 150 bis 500 EUR.","missing":"{site}: kein Wert für dieses Land.","none":"Gib mindestens einen Preis von 150 bis 500 EUR ein."}, f = document.getElementById("f"), out = document.getElementById("out");
+const eur = new Intl.NumberFormat("de", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const add = (tag, text, to = out) => { const e = document.createElement(tag); e.textContent = text; to.append(e); return e; };
+const say = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
+f.addEventListener("submit", (e) => {
+  e.preventDefault(); out.replaceChildren();
+  const ask = { ["StockX|" + f.level.value]: f.stockx.value, "Alias / GOAT|Rating 90+": f.goat.value, "eBay|Business seller": f.ebay.value, "WeTheNew|Bank transfer": f.wtn.value };
+  const r = compare(DATA[f.country.value], Object.fromEntries(Object.entries(ask).filter((x) => x[1].trim()).map(([k, v]) => [k, number(v)]))), cost = number(f.cost.value);
+  for (const x of r.rows) if (x.site === "eBay") x.value -= number(f.post.value) ?? 0;
+  r.rows.sort((a, b) => b.value - a.value);
+  add("p", r.rows.length ? say(M.best, { site: r.rows[0].site, x: eur.format(r.rows[0].value) }) : M.none).className = "verdict";
+  const dl = add("dl", "");
+  for (const { site, value } of r.rows) { add("dt", site, dl); add("dd", eur.format(value) + " EUR" + (cost === null ? "" : " (" + M.profit + " " + eur.format(value - cost) + ")"), dl); }
+  for (const { site, why } of r.skipped) add("p", say(M[why], { site })).className = "note";
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"sneaker-marketplace-fees","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node test.mjs && python test_payout.py"}}
